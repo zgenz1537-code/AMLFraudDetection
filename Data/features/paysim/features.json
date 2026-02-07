@@ -1,0 +1,34 @@
+{
+    "OldFeatures": [
+        "step",
+        "type",
+        "amount",
+        "nameOrig",
+        "oldbalanceOrg",
+        "newbalanceOrig",
+        "nameDest",
+        "oldbalanceDest",
+        "newbalanceDest",
+        "isFraud"
+    ],
+    "NewFeatures": [
+        "amount_to_balance_ratio",
+        "balance_change_ratio",
+        "balance_error",
+        "is_full_drain"
+    ],
+    "RequiredFeatures": [
+        "step",
+        "type",
+        "amount",
+        "oldbalanceOrg",
+        "newbalanceOrig",
+        "oldbalanceDest",
+        "newbalanceDest",
+        "isFraud",
+        "amount_to_balance_ratio",
+        "balance_change_ratio",
+        "balance_error",
+        "is_full_drain"
+    ]
+}
